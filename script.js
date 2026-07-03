@@ -5,7 +5,7 @@ function display()
     let inp=document.querySelector(".in").value;
     main.innerHTML+=`<div>
     <p class="v">${inp}</p> 
-    <button  class="b" onclick="deletetask(this)"> delete the task </button></div>`
+    <button  class="b" onclick="deletetask(this)"> Delete the task </button></div>`
 }
 function deletetask(button)
 {
